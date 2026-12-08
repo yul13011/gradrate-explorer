@@ -5,6 +5,8 @@
 .env.*
 *.env
 secrets.toml
+# Google service-account keys (question-log sheets)
+Service Account Key/
 
 # --- Raw IPEDS source data (huge: ~5.9 GB; .accdb files exceed GitHub's 100 MB limit) ---
 # The app only needs the derived Gradrate_*.db, which IS committed.
